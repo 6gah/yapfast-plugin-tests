@@ -12,9 +12,13 @@ from test 7 on, a test build looks for new test builds here, never for yapfast's
 
 ## problems
 
-open an [issue](https://github.com/6gah/yapfast-plugin-tests/issues) with:
+report bugs at **[hurt.bio/yapfast-plugins/report](https://hurt.bio/yapfast-plugins/report)** and follow what got fixed on the **[board](https://hurt.bio/yapfast-plugins/bugs)**. the form picks the build for you from the version line, takes screenshots and your yapfast.log, and highlights anything private in the log (tokens, emails and your pc username are removed automatically) so you can edit it before sending. only i see the files, and they are deleted 30 days after the report is closed.
+
+what helps:
 
 1. the version line from settings, about (copy version button)
 2. which plugin, what you did, what you expected and what happened
 3. a screenshot if it looks wrong, with private chats cropped out
-4. if it crashed or froze, yapfast.log from the data folder (look through it first)
+4. if it crashed or froze, yapfast.log from the data folder
+
+[issues](https://github.com/6gah/yapfast-plugin-tests/issues) still work if you prefer github.
